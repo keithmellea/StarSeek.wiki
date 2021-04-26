@@ -1,4 +1,8 @@
-Hello, and welcome to the year 2183. The discovery of ancient alien technology on the moons of Mars has allowed humanity to greatly accelerate space travel technology, to the point where we can easily traverse the galaxy in a matter of days.
+![](https://i.imgur.com/b5fGoQY.png)
+
+## Hello, and welcome to the year 2183. 
+
+The discovery of ancient alien technology on the moons of Mars has allowed humanity to greatly accelerate space travel technology, to the point where we can easily traverse the galaxy in a matter of days.
 
 We are StarSeek, and we facilitate your astronautical urges. Pick a spot in the galaxy, whether it be a resort floating around the ring of Jupiter, or deep in the jungles of Osiris, and it's yours.
 
