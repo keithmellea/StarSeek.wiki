@@ -47,10 +47,19 @@ Backend routes included:
 - 'GET /hosts/:id
 - 'POST /bookings'
 
+##Bookings
+### '/bookings'
+
+- 'GET /bookings'
+- 'GET /bookings/:id
+
+##Spots Search
+### '/search'
+
+GET - '/search'
+
 ## User Profile
 ### `/users/:id`
-
-This page displays an individual user's profile, with the ability to edit or delete the profile account page.
 
 Backend routes included: 
 
