@@ -30,7 +30,7 @@ Backend routes included:
 - `GET /`
 - `GET /Spots`
 
-##Seek
+## Seek
 #### '/spots'
 
 This page displays all spots in a table and on a map. The user can categorize these spots based on location, rating, etc, or pick one from the map.
@@ -47,13 +47,13 @@ Backend routes included:
 - 'GET /hosts/:id
 - 'POST /bookings'
 
-##Bookings
+## Bookings
 ### '/bookings'
 
 - 'GET /bookings'
 - 'GET /bookings/:id
 
-##Spots Search
+## Spots Search
 ### '/search'
 
 GET - '/search'
