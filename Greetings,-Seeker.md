@@ -1,6 +1,6 @@
 ![](https://www.nasa.gov/sites/default/files/thumbnails/image/potw2103a.jpg)
 
-## Hello, and welcome to the year 2183. 
+## Welcome to the year 2183. 
 
 The discovery of ancient alien technology on the moons of Mars has allowed humanity to greatly accelerate space travel technology, to the point where we can easily traverse the galaxy in a matter of days.
 
