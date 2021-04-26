@@ -29,9 +29,7 @@
 ## 6. Reviews
 
 -Only logged in users who have completed a booking may leave a review for a particular spot.
-
 -Logged in users can delete or edit reviews.
-
 -Logged in users can add 1-5 stars to rate a spot, as well as a description.
 
 
